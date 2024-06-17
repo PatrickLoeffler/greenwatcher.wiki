@@ -1,1 +1,1 @@
-![Alt text here](diagram.drawio)
+![Alt text here](images/diagram.drawio)
